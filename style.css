@@ -1,0 +1,55 @@
+body {
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+    gap: 40px;
+}
+
+.body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+#myImage {
+    width: 160px;
+    height: 190px;
+}
+
+#onBtn,
+#offBtn {
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    margin: 8px;
+    padding: 12px 20px;
+    border: none;
+    background-color: red;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+#onBtn:hover,
+#offBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
